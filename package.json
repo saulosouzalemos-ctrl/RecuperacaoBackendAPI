@@ -1,0 +1,25 @@
+{
+  "name": "recuperacaobackendapi",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/saulosouzalemos-ctrl/RecuperacaoBackendAPI#readme",
+  "bugs": {
+    "url": "https://github.com/saulosouzalemos-ctrl/RecuperacaoBackendAPI/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/saulosouzalemos-ctrl/RecuperacaoBackendAPI.git"
+  },
+  "license": "ISC",
+  "author": "saulo",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --watch index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
